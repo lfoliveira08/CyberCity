@@ -80,7 +80,7 @@ Change the line-1 date to the date of its newest content, or drop the date from 
 
 **Done when:** `grep -rn "Status (" PLC_Logic/*/README.md SCADA_HMI/*/README.md` returns nothing, and every fact removed is findable in a `Build_Log.md`.
 
-- [ ] T4 approved by Luis   - [ ] T4 done
+- [x] T4 approved by Luis (Nov 29, 2026, in chat — approved on condition no fact is lost, which the task already requires: move each unique line to that system's `Build_Log.md` first, then replace the paragraph)   - [ ] T4 done
 
 ---
 

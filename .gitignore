@@ -34,3 +34,9 @@ Security_Capture/Attack_Execution_Playbook.md
 
 # Claude-session output scratch, not project content
 Claude outputs/
+
+# Demo and capture video stays off GitHub, same rule as the pcaps (Luis, Nov 16, 2026).
+# Demo_Videos/README.md IS committed so the repo records what footage exists.
+Demo_Videos/**/*.mp4
+Demo_Videos/**/*.mov
+Demo_Videos/**/*.mkv

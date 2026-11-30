@@ -209,7 +209,8 @@ valid demo of "2 of 3 nodes drop," just not the full-blackout story. See `STATUS
   low-value field device collaterally took down the *entire* SCADA visibility layer. That is a
   stronger, more concrete argument for **M0930 Network Segmentation** than the originally-scoped
   scenario would have made: on a properly segmented network, this flood would have stayed
-  contained to `.14`'s own segment.
+  contained to `.14`'s own segment. **Full write-up with pcap-verified packet counts and rates:
+  `Scenario9_Finding.md` (Nov 29, 2026).**
 - **Real-world attack:** **Industroyer SIPROTEC DoS** (ESET-reported, Dragos-disputed) via
   **CVE-2015-5374**; general availability attacks (Ukraine recovery sabotage).
 - **ATT&CK:** **T0814 Denial of Service** · impact T0826 Loss of Availability, T0829 Loss of View
@@ -370,8 +371,13 @@ in this lab, so true DDoS is not reproduced; this scenario demonstrates the dist
 
 ## Scenario 10 — Red / Blue exercise (composite)
 
-- Runs #3, #4, #5, #7 and #11 in one session on a single timeline for the Blue Team to review
-  afterward. No new technique; the union of the above. Capture filter: all of the above.
+*(Corrected Nov 29, 2026 — this line said "#3, #4, #5, #7 and #11" since Nov 7, written before
+Scenario 6 was repurposed on Nov 15. It never got updated once Scenario 6 was added to the
+composite script. `s10_redblue.py`'s actual `SEQUENCE` is the source of truth; `Attack_Execution_Playbook.md`'s
+S10 card already matched it. This line did not.)*
+
+- Runs **#3, #4, #5, #6, #7 and #11** in one session on a single timeline for the Blue Team to
+  review afterward. No new technique; the union of the above. Capture filter: all of the above.
 
 ---
 

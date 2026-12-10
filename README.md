@@ -10,6 +10,21 @@ A 3D-printed **smart-campus cyber-physical security testbed**: two model buildin
 
 > **Lab use only.** The attack scenarios in this repo target a private, isolated test network built for this project. Do not run them against systems you do not own or have written permission to test.
 
+## Demo
+
+[![CyberCampus film: click to watch](docs/images/cybercampus-poster.jpg)](Demo_Videos/Published/20261208_demo_campus_cybercampus-film.mp4)
+
+**Click the picture to watch the 1:38 film** (the system running normally). The scenario reel, [`20261207_demo_campus_scenarios-reel.mp4`](Demo_Videos/Published/20261207_demo_campus_scenarios-reel.mp4) (1:13), shows scenarios 4 to 8 and 11 with the terminal, the Ignition screen and the physical rig side by side.
+
+| | |
+|---|---|
+| ![Sensor to screen and back: the command path from the campus map to the motors](docs/images/screen-to-motor-diagram.jpg) | ![Campus overview with the eight systems labelled](docs/images/campus-overview.jpg) |
+| *Command path: Ignition to OpenPLC to ESP32 to motor* | *The eight systems across the two buildings* |
+| ![Elevator display showing floor 3, door closing](docs/images/elevator-display.jpg) | ![Fire alarm with the LED blinking red](docs/images/fire-alarm.jpg) |
+| *BSH Elevator: the car's own display* | *BSH Fire Alarm: LED blinking red* |
+| ![Power Box: the base tile lifted, with the relays that switch each building's power](docs/images/power-box.jpg) | |
+| *Power Box: relays that switch power to the building's other systems* | |
+
 ## What it is
 
 Two buildings, **BSH** and **Founder's Hall (FH)**, with four subsystems each. Every subsystem is an ESP32 acting as a plain **Modbus TCP slave**. Each ESP32 is polled by **its own OpenPLC instance** running in a Docker container, and one **Ignition** SCADA gateway reads all eight PLCs and evaluates cross-system cascade rules (for example, a fire alarm taking the elevator out of service).

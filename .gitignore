@@ -31,12 +31,16 @@ Security_Capture/Kali/*_Runbook.md
 Security_Capture/Captures/*.pcap
 Security_Capture/Captures/*.pcapng
 Security_Capture/Attack_Execution_Playbook.md
+# Modified PLC programs used as attack payloads (Scenario 12 injection demo), Luis, Dec 9, 2026.
+Security_Capture/Kali/*.st
 
 # Claude-session output scratch, not project content
 Claude outputs/
 
-# Demo and capture video stays off GitHub, same rule as the pcaps (Luis, Nov 16, 2026).
-# Demo_Videos/README.md IS committed so the repo records what footage exists.
+# Demo and capture video stays off GitHub (Luis, Nov 16, 2026), EXCEPT the two finished
+# videos in Demo_Videos/Published/ (Luis, Dec 9, 2026: "those are the videos that need to go").
+# Raw/ and Edited/ stay local. Demo_Videos/README.md IS committed so the repo records what footage exists.
 Demo_Videos/**/*.mp4
 Demo_Videos/**/*.mov
 Demo_Videos/**/*.mkv
+!Demo_Videos/Published/*.mp4

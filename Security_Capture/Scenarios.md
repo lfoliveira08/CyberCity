@@ -294,10 +294,14 @@ valid demo of "2 of 3 nodes drop," just not the full-blackout story. See `STATUS
 
 *(Added Nov 8, 2026, Luis's decision. This is the "HMI lies" half of Stuxnet that
 `Real_World_Incidents.md` previously marked out of scope — now **in scope** as a deliberate
-man-in-the-middle scenario. **GATED:** the SCADA-side position (B) depends on the Docker/L2
-networking; feasibility to be checked **Nov 9, 2026** before any runbook is written. Scenario 13
-remains the final **destructive** scenario; #14 is a non-destructive **deception** scenario.
-Nothing run.)*
+man-in-the-middle scenario. Scenario 13 remains the final **destructive** scenario; #14 is a
+non-destructive **deception** scenario. **Network check done Nov 30, 2026** (full detail:
+`Kali/Scenario14_IRONGATE_MITM_Runbook.md`) — position B (container ↔ Ignition) confirmed
+feasible, the containers are real L2 hosts via macvlan, not NAT'd behind VM 100. Position A
+(ESP32 ↔ container) expected feasible by the same pattern, not yet directly confirmed (the
+FireAlarm ESP32s were off during the check). The scenario is no longer blind-gated; the
+runbook's own brief ARP-spoof-and-confirm test is still owed before the full run. Nothing run
+yet.)*
 
 - **Goal:** fake the monitored view at **both** tiers so a real manipulation (or a real field
   event) is hidden from the PLC logic **and** from the operator — the IRONGATE technique of

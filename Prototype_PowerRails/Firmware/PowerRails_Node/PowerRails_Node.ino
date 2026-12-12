@@ -58,8 +58,7 @@
 // WiFi + static IP  --  FILL IN locally, do not commit real values
 // ---------------------------------------------------------------------------
 const char* ssid     = "SCT5";      // FILL IN
-const char* password = "S3n!0rC@p";  // FILL IN
-
+const char* password = "YOUR_WIFI_PASSWORD";  // FILL IN locally, do not commit real values
 // FILL IN the last number: a free address, NOT .11-.14, .21-.24, .111-.114, .121-.124
 IPAddress ip(192, 168, 50, 14);
 IPAddress gateway(192, 168, 50, 1);
